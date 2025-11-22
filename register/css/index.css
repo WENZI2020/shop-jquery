@@ -1,0 +1,214 @@
+html,
+body {
+	width: 100%;
+	padding: 0;
+	margin: 0 auto;
+}
+
+.i1 {
+	display: inline-block;
+	width: 6px;
+	height: 6px;
+	border-right: 1px solid #666666;
+	border-bottom: 1px solid #666666;
+	transform: rotate(45deg);
+	position: relative;
+	top: -3px;
+}
+
+.i2 {
+	display: inline-block;
+	width: 6px;
+	height: 6px;
+	border-right: 1px solid #666666;
+	border-bottom: 1px solid #666666;
+	transform: rotate(-45deg);
+	position: relative;
+	top: -0.5px;
+}
+
+.header {
+	width: 1200px;
+	height: 82px;
+	margin: 0 auto 20px;
+	border-bottom: 2px solid #B1191A;
+	position: relative;
+	text-align: center;
+}
+
+.header>h1 {
+	height: 82px;
+	line-height: 82px;
+	position: absolute;
+	color: #F70A0A;
+	font-size: 0;
+	top: 0;
+	left: 14px;
+	display: inline-block;
+}
+
+.header>h1>img {
+	vertical-align: middle;
+}
+
+.section {
+	width: 1200px;
+	height: 522px;
+	margin: 0 auto;
+	border: 1px solid #DFDFDF;
+}
+
+.section>h2 {
+	height: 40px;
+	line-height: 40px;
+	border-bottom: 1px solid #DFDFDF;
+	padding: 0 10px;
+	color: #333333;
+	background: #ECECEC;
+	font-size: 17px;
+}
+
+.section>h2>div {
+	float: right;
+}
+
+.section>h2>div>span {
+	color: #c81623;
+}
+
+
+
+form {
+	padding-top: 54px;
+}
+
+form>label {
+	position: relative;
+	display: block;
+	margin-left: 400px;
+	height: 36px;
+	width: 240px;
+}
+
+form>label:first-child+label {
+	margin: 20px 0 20px 400px;
+}
+
+form>label>input {
+	text-indent: 10px;
+	border: 1px solid #999999;
+	height: 34px;
+	line-height: 34px;
+	width: 238px;
+	font-size: 14px;
+	color: #999999;
+	border-radius: 0;
+	outline-width: 0;
+}
+
+form>label>span {
+	position: absolute;
+	right: 240px;
+	top: 0;
+	font-size: 14px;
+	color: #4d4d4d;
+	text-align: right;
+	height: 36px;
+	line-height: 36px;
+	width: 120px;
+}
+
+form>label>p {
+	position: absolute;
+	left: 252px;
+	top: 0;
+	height: 36px;
+	line-height: 36px;
+	width: 260px;
+	font-size: 11px;
+	color: #df3033;
+}
+
+form>label>p>img {
+	vertical-align: middle;
+	padding-right: 5px;
+}
+
+form>button {
+	white-space: pre;
+	margin-left: 408px;
+	height: 34px;
+	width: 200px;
+	font-size: 14px;
+	background: #c81623;
+	color: #ffffff;
+	border-width: 0;
+}
+
+form .argee {
+	margin: 0 0 8px 397px;
+	height: 99px;
+	line-height: 99px;
+	font-size: 12px;
+	color: #4d4d4d;
+}
+
+form .argee>img {
+	vertical-align: middle;
+	padding-right: 12px;
+}
+
+form .argee>span {
+	color: #1ba1e6;
+	padding-left: 7px;
+}
+
+form .level {
+	margin: 0 0 10px 477px;
+	height: 33px;
+	line-height: 33px;
+	font-size: 12px;
+	color: #bebebe;
+}
+
+form .level>li {
+	display: inline-block;
+	height: 13px;
+	line-height: 13px;
+	color: #ffffff;
+	background: #de1111;
+	margin-left: 9px;
+	width: 34px;
+	text-align: center;
+}
+
+form .level>li+li {
+	margin-left: 0px;
+	background: #40b83f;
+}
+
+form .level>li+li+li {
+	margin-left: 0px;
+	background: #f79100;
+}
+
+.more {
+	width: 1200px;
+	margin: 24px auto 16px;
+	text-align: center;
+	font-size: 12px;
+	color: #666666;
+}
+
+.contact {
+	width: 1200px;
+	margin: 0 auto;
+	padding-bottom: 36px;
+	text-align: center;
+	font-size: 11px;
+	color: #666666;
+}
+
+.contact>div:first-child {
+	margin-bottom: 9px;
+}
